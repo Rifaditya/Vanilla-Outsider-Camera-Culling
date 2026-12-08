@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <!-- VO: Camera Culling | Dasik Studio Vector Icon -->
+  <rect width="128" height="128" fill="#2A2C2E"/>
+  
+  <!-- Eye / Camera Aperture on left -->
+  <path d="M12 64 C20 50 36 50 44 64 C36 78 20 78 12 64 Z" fill="#FFFFFF"/>
+  <circle cx="28" cy="64" r="6" fill="#2A2C2E"/>
+  <circle cx="28" cy="64" r="2.5" fill="#FFFFFF"/>
+  <!-- Frustum FOV rays stopping cleanly at occluder -->
+  <polygon points="46,60 72,38 72,90 46,68" fill="#A7AFB9" opacity="0.28"/>
+  <line x1="46" y1="60" x2="72" y2="38" stroke="#A7AFB9" stroke-width="3"/>
+  <line x1="46" y1="68" x2="72" y2="90" stroke="#A7AFB9" stroke-width="3"/>
+  <!-- Occluder solid wall block -->
+  <rect x="70" y="34" width="16" height="60" rx="2" fill="#FFFFFF"/>
+  <!-- Culled / hidden dashed wireframe block behind wall -->
+  <rect x="94" y="46" width="22" height="36" rx="2" fill="none" stroke="#A7AFB9" stroke-width="4" stroke-dasharray="6,4"/>
+
+</svg>
