@@ -1,19 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
-  <!-- VO: Camera Culling | Dasik Studio Vector Icon -->
+  <!-- VO: Camera Culling | Dasik Studio Keyword Icon -->
   <rect width="128" height="128" fill="#2A2C2E"/>
+  <rect x="7" y="7" width="114" height="114" rx="12" fill="none" stroke="#35383C" stroke-width="3"/>
   
-  <!-- Eye / Camera Aperture on left -->
-  <path d="M12 64 C20 50 36 50 44 64 C36 78 20 78 12 64 Z" fill="#FFFFFF"/>
-  <circle cx="28" cy="64" r="6" fill="#2A2C2E"/>
-  <circle cx="28" cy="64" r="2.5" fill="#FFFFFF"/>
-  <!-- Frustum FOV rays stopping cleanly at occluder -->
-  <polygon points="46,60 72,38 72,90 46,68" fill="#A7AFB9" opacity="0.28"/>
-  <line x1="46" y1="60" x2="72" y2="38" stroke="#A7AFB9" stroke-width="3"/>
-  <line x1="46" y1="68" x2="72" y2="90" stroke="#A7AFB9" stroke-width="3"/>
-  <!-- Occluder solid wall block -->
-  <rect x="70" y="34" width="16" height="60" rx="2" fill="#FFFFFF"/>
-  <!-- Culled / hidden dashed wireframe block behind wall -->
-  <rect x="94" y="46" width="22" height="36" rx="2" fill="none" stroke="#A7AFB9" stroke-width="4" stroke-dasharray="6,4"/>
-
+  <!-- Collection prefix pill -->
+  <rect x="34" y="18" width="60" height="22" rx="4" fill="#E6E9EE"/>
+  <text x="64" y="34" text-anchor="middle" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-weight="900" font-size="14" letter-spacing="1.5" fill="#2A2C2E">VO:</text>
+  <text x="64" y="87" text-anchor="middle" font-family="'Segoe UI', 'Arial Black', Arial, sans-serif" font-weight="900" font-size="31" letter-spacing="-0.8" fill="#FFFFFF">CULL</text>
+  <rect x="26" y="108" width="76" height="3.5" rx="1.5" fill="#A7AFB9" opacity="0.6"/>
 </svg>
