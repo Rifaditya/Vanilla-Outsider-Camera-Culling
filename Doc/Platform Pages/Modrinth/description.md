@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Rifaditya/Vanilla-Outsider-Camera-Culling/main/Doc/Media/icon.png" alt="Camera Culling Mod Icon" width="180">
+<img src="https://dasik-mc-studio.pages.dev/vo-camera-culling/icon.png" alt="Camera Culling Mod Icon" width="180">
 
 </div>
 <p align="center">
     <a href="https://modrinth.com/mod/fabric-api"><img src="https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&logo=fabric" alt="Requires Fabric API"></a>
     <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk" alt="Java">
-    <img src="https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge" alt="License">
+    <img src="https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge" alt="License">
     <img src="https://img.shields.io/badge/Minecraft-1.20.1--26.x-brightgreen?style=for-the-badge" alt="Minecraft 1.20.1-26.x">
 </p>
 
@@ -14,7 +14,6 @@
 
 **Active Version Policy:** I build **1 JAR for 1 Version**. I support active Minecraft version anchors: **1.20.1**, **1.21.1**, **1.21.11**, and Modern Sovereign **26.1.2**, **26.2**, and **26.3+**. Each version is compiled natively with zero compromises.
 
-> **Unrender the unseen. Lightweight, zero-allocation camera occlusion culling, 2-sided sign text culling & distance entity detail LOD.**
 
 **The Vanilla Problem:** In vanilla Minecraft, the game's renderer extracts render states and draws thousands of entities, block entities, particle quads, and sign text glyphs even when they are hidden behind solid walls, underground in caves, or obscured from your field of view. Furthermore, rendering fully-resolved secondary model layers on distant mobs consumes precious GPU fillrate and memory bandwidth.
 
@@ -22,7 +21,7 @@
 
 Part of the **Vanilla Outsider Collection** — mods that refine the vanilla experience with modern standards.
 
-🔗 **Official GitHub Wiki**: [https://github.com/Rifaditya/Vanilla-Outsider-Camera-Culling/wiki](https://github.com/Rifaditya/Vanilla-Outsider-Camera-Culling/wiki)
+🔗 **Official Documentation Portal**: [https://dasik-mc-studio.pages.dev/vo-camera-culling/](https://dasik-mc-studio.pages.dev/vo-camera-culling/)
 
 ---
 
@@ -80,7 +79,6 @@ Want specific entities to never be culled under any circumstances? Camera Cullin
 
 - **Client Personal Blacklist**: Stored locally in `config/camera-culling.json`. You can blacklist your favorite companions (e.g. `minecraft:wolf`, `minecraft:allay`, `minecraft:cat`).
 - **Server Admin Blacklist**: Configured in `config/camera-culling-server.json`. Server operators can enforce server-wide entity immunity across all connected clients.
-- **Full Immunity**: Blacklisted entities are 100% exempt from block occlusion culling, crowd overdraw culling, and detail LOD downscaling.
 
 ### 👑 Dynamic Boss & Mini-Boss Immunity
 
@@ -121,8 +119,6 @@ All settings can be inspected and adjusted in-game via the `/cameraculling` comm
 /cameraculling crowdculling <true|false>            → Toggle crowd overdraw / entity-behind-entity culling
 /cameraculling cluster <1-128>                      → Set cluster density cap for packed mob pens (default: 8)
 /cameraculling entitylod [true|false]               → Toggle entity detail & secondary layer LOD
-/cameraculling entitylod distance <4.0-256.0>       → Set entity detail LOD distance threshold (default: 32.0m)
-/cameraculling texturlod <true|false>               → Alias for entity detail LOD toggle
 /cameraculling bossimmunity <true|false>            → Toggle boss & mini-boss immunity
 /cameraculling bosshealth <boss_hp> [miniboss_hp]   → Set major boss health threshold (default: 150.0 HP)
 /cameraculling minibosshealth <miniboss_hp>         → Set mini-boss health threshold (default: 50.0 HP)
@@ -176,7 +172,6 @@ Settings are saved directly to `config/camera-culling.json`:
 
 ### 📥 Install Instructions
 1. Install **[Fabric API](https://modrinth.com/mod/fabric-api)**.
-2. (Optional) Install **[ModMenu](https://modrinth.com/mod/modmenu)** and **[YetAnotherConfigLib](https://modrinth.com/mod/yacl)** for in-game graphical settings.
 3. Download the latest **Camera Culling** JAR for your Minecraft version and place it in your `.minecraft/mods` folder.
 4. Launch Minecraft and enjoy smooth, optimized frame rates!
 
@@ -198,7 +193,7 @@ If you enjoy **Camera Culling** and the **Vanilla Outsider** philosophy, conside
 | :--- | :--- |
 | **Creator** | **Dasik** (Rifaditya) |
 | **Collection** | Vanilla Outsider |
-| **License** | GNU GPLv3 |
+| **License** | [Dasik Source-on-Request License (DSRL v1.0)](https://rifaditya.github.io/DSRL/) |
 
 ---
 
@@ -207,7 +202,7 @@ If you enjoy **Camera Culling** and the **Vanilla Outsider** philosophy, conside
 > You are fully welcome to include this mod in any modpack on any platform! However, the mod file must be downloaded directly through official distribution channels (**Modrinth** or **CurseForge**). Re-uploading, mirroring, or redistributing the original mod JAR to third-party mirror sites, scraper portals, or unauthorized launchers is strictly prohibited.
 > <br><br>
 > **⚖️ License & Fork Guidelines (No Zero-Change Re-uploads):**<br>
-> This project is open-source under the **GNU GPLv3**. You are fully encouraged to inspect the code, learn from it, and fork the repository to create genuine modifications, substantial feature expansions, or community ports—provided your project remains open-source under GPLv3 with proper attribution.<br>
+> This project is open-source under [**DSRL v1.0**](https://rifaditya.github.io/DSRL/). You are fully encouraged to inspect the code, learn from it, and fork the repository to create genuine modifications, substantial feature expansions, or community ports—provided your project remains open-source under **DSRL v1.0** with proper attribution.<br>
 > **However, straight 1:1 re-uploads, clone forks with no meaningful functional changes, or re-publishing identical builds under different project names (e.g. to farm downloads or rewards) are strictly forbidden.**
 
 ---
