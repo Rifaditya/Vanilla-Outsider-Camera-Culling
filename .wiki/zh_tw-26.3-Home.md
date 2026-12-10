@@ -17,7 +17,7 @@
 | **Java 環境要求** | Java 25 (`release = 25`) |
 | **Fabric Loader** | `>=0.18.4` |
 | **Fabric API** | `0.156.1+26.3` |
-| **開源許可證** | [DSRL v1.0](https://rifaditya.github.io/DSRL/license.html) |
+| **授權許可證** | [DSRL v1.0](https://rifaditya.github.io/DSRL/license.html) |
 | **子專案目錄路徑** | `Camera Culling v26.3/Camera Culling 26.3` |
 
 ---
