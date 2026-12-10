@@ -46,7 +46,7 @@ File `build.gradle` subproyek mencakup tugas arsip otomatis:
   "authors": [
     "Dasik (Rifaditya)"
   ],
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "environment": "client",
   "entrypoints": {
     "client": [

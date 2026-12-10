@@ -47,5 +47,5 @@ Camera Culling разрабатывается в строгом соответс
 ---
 
 <p align="center">
-  <em>Разработано <strong>Dasik (Rifaditya)</strong> | Лицензия <strong>GNU General Public License v3.0 (GPLv3)</strong></em>
+  <em>Разработано <strong>Dasik (Rifaditya)</strong> | Лицензия <strong>Dasik Source-on-Request License (DSRL v1.0)</strong></em>
 </p>

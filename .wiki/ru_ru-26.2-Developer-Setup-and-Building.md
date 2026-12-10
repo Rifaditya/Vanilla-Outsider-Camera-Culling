@@ -47,7 +47,7 @@
   "name": "Camera Culling",
   "description": "High-performance client-side rendering optimization mod.",
   "authors": ["Dasik (Rifaditya)"],
-  "license": "GPL-3.0",
+  "license": "DSRL-1.0",
   "environment": "client",
   "entrypoints": {
     "client": [

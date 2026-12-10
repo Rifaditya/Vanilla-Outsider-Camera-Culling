@@ -46,7 +46,7 @@ Die Datei `build.gradle` des Unterprojekts enthält eine automatisierte Archivie
   "authors": [
     "Dasik (Rifaditya)"
   ],
-  "license": "GPL-3.0-or-later",
+  "license": "DSRL-1.0",
   "environment": "client",
   "entrypoints": {
     "client": [

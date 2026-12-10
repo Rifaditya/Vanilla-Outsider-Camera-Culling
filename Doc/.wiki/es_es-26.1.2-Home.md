@@ -17,7 +17,7 @@ Bienvenido al centro de documentación de **Minecraft 26.1.2** para **Camera Cul
 | **Requisito de Java** | Java 25 (`release = 25`) |
 | **Fabric Loader** | `>=0.18.4` |
 | **Fabric API** | `0.145.4+26.1.2` |
-| **Licencia** | GNU General Public License v3.0 (GPLv3) |
+| **Licencia** | [DSRL v1.0](https://rifaditya.github.io/DSRL/license.html) |
 | **Ruta del subproyecto** | `Camera Culling v26.1/Camera Culling 26.1` |
 
 ---

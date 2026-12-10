@@ -17,7 +17,7 @@
 | **Java要件** | Java 25 (`release = 25`) |
 | **Fabric Loader** | `>=0.18.4` |
 | **Fabric API** | `0.145.4+26.2` |
-| **ライセンス** | GNU General Public License v3.0 (GPLv3) |
+| **ライセンス** | [DSRL v1.0](https://rifaditya.github.io/DSRL/license.html) |
 | **サブプロジェクトパス** | `Camera Culling v26.2/Camera Culling 26.2` |
 
 ---

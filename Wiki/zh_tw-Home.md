@@ -47,5 +47,5 @@ Camera Culling 遵循嚴格的 **1 JAR 1 Version**（一個版本一個 JAR）�
 ---
 
 <p align="center">
-  <em>開發者: <strong>Dasik (Rifaditya)</strong> | 使用 <strong>GNU General Public License v3.0 (GPLv3)</strong> 授權</em>
+  <em>開發者: <strong>Dasik (Rifaditya)</strong> | 使用 <strong>Dasik Source-on-Request License (DSRL v1.0)</strong> 授權</em>
 </p>

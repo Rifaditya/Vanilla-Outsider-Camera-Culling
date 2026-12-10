@@ -47,5 +47,5 @@ Camera Culling dikembangkan di bawah aturan ketat **1 JAR 1 Versi**. Pilih versi
 ---
 
 <p align="center">
-  <em>Dikembangkan oleh <strong>Dasik (Rifaditya)</strong> | Dilisensikan di bawah <strong>GNU General Public License v3.0 (GPLv3)</strong></em>
+  <em>Dikembangkan oleh <strong>Dasik (Rifaditya)</strong> | Dilisensikan di bawah <strong>Dasik Source-on-Request License (DSRL v1.0)</strong></em>
 </p>

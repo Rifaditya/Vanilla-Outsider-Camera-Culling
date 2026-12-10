@@ -47,5 +47,5 @@ Camera Culling wird unter dem strikten Prinzip **1 JAR 1 Version** entwickelt. W
 ---
 
 <p align="center">
-  <em>Entwickelt von <strong>Dasik (Rifaditya)</strong> | Lizenziert unter <strong>GNU General Public License v3.0 (GPLv3)</strong></em>
+  <em>Entwickelt von <strong>Dasik (Rifaditya)</strong> | Lizenziert unter <strong>Dasik Source-on-Request License (DSRL v1.0)</strong></em>
 </p>
