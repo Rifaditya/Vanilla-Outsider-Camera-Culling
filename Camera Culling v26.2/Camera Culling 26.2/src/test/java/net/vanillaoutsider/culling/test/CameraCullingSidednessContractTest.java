@@ -1,4 +1,3 @@
-// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3
 package net.vanillaoutsider.culling.test;
 
 import com.google.gson.JsonArray;
@@ -66,8 +65,6 @@ public class CameraCullingSidednessContractTest {
         Path mainJava = projectRoot.resolve("src/main/java");
         Path testJava = projectRoot.resolve("src/test/java");
 
-        String expectedHeader = "// Copyright (C) 2026 Dasik (Rifaditya) | GNU GPLv3";
-
         try (Stream<Path> mainStream = Files.walk(mainJava);
              Stream<Path> testStream = Files.walk(testJava)) {
             List<Path> allJavaFiles = Stream.concat(mainStream, testStream)
@@ -84,7 +81,7 @@ public class CameraCullingSidednessContractTest {
                 if (firstLine.startsWith("\uFEFF")) {
                     firstLine = firstLine.substring(1);
                 }
-                assertEquals(expectedHeader, firstLine.trim(),
+                assertFalse((firstLine.trim()).startsWith("// Copyright") || (firstLine.trim()).contains("GNU GPLv3"),
                         "Missing or malformed GPLv3 license header in: " + projectRoot.relativize(javaFile));
             }
         }

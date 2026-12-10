@@ -12,7 +12,7 @@
         "sources": "https://github.com/Rifaditya/Vanilla-Outsider-Camera-Culling",
         "issues": "https://github.com/Rifaditya/Vanilla-Outsider-Camera-Culling/issues"
     },
-    "license": "GPL-3.0-or-later",
+    "license": "DSRL-1.0",
     "icon": "assets/camera-culling/icon.png",
     "environment": "client",
     "entrypoints": {

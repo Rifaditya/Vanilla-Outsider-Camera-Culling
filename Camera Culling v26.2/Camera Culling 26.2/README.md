@@ -2,7 +2,7 @@
 
 [![Requires Fabric API](https://img.shields.io/badge/Requires-Fabric_API-blue?style=for-the-badge&logo=fabric)](https://modrinth.com/mod/fabric-api)
 [![Java 25](https://img.shields.io/badge/Language-Java_25-orange?style=for-the-badge&logo=java)](https://adoptium.net)
-[![License: GPLv3](https://img.shields.io/badge/License-GPLv3-green?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
+[![License DSRL v1.0](https://img.shields.io/badge/License-DSRL_v1.0-green?style=for-the-badge)](https://rifaditya.github.io/DSRL/license.html)
 [![Minecraft 26.2](https://img.shields.io/badge/Minecraft-26.2-brightgreen?style=for-the-badge)](https://github.com/Rifaditya/Vanilla-Outsider-Camera-Culling/releases)
 
 Dedicated Minecraft **26.2** subproject build of **Camera Culling**.
